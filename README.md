@@ -8,7 +8,7 @@ A Claude Code plugin that turns interface-design literature into rules you can m
 ## Install
 
 ```
-/plugin marketplace add /home/sebastiao/Projects/ui-principles
+/plugin marketplace add sebastiaoteixeira/ui-principles
 /plugin install ui-principles@ui-principles
 ```
 

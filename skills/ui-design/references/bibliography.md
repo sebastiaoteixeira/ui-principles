@@ -1,6 +1,6 @@
 # Bibliography
 
-Links point to free, legitimate copies where they exist, otherwise to the DOI. A local copy of most sources may exist under `/mnt/workspace/design-theory/sources/<file>`; it is an optional convenience and this plugin never depends on it.
+Links point to free, legitimate copies where they exist, otherwise to the DOI.
 
 ## Perception and layout
 
