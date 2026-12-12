@@ -1,0 +1,14 @@
+{
+  "name": "ui-principles",
+  "description": "Local marketplace for the ui-principles plugin.",
+  "owner": {
+    "name": "Sebastião Teixeira"
+  },
+  "plugins": [
+    {
+      "name": "ui-principles",
+      "source": "./",
+      "description": "Evidence-based UI design rules and a measured UI evaluation command."
+    }
+  ]
+}

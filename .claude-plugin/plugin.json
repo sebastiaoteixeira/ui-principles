@@ -1,0 +1,8 @@
+{
+  "name": "ui-principles",
+  "version": "0.1.0",
+  "description": "Evidence-based UI design rules with measurable criteria, and a rendered-page evaluation that reports cited, ranked findings.",
+  "author": {
+    "name": "Sebastião Teixeira"
+  }
+}
